@@ -1,0 +1,18 @@
+# Dependabot configuration for jharris171185/harris-apps.
+#
+# Reality of this repo (checked Dec 29, 2026): it is a release host.
+# The git tree holds only README.md and release artifacts — there are
+# NO language dependency manifests here (no package.json, no .csproj,
+# no build.gradle, no requirements.txt), so Dependabot version updates
+# have nothing to track today. The fleet's real dependencies live in
+# the local build trees, which are not in this repository.
+#
+# The one ecosystem that can ever apply here is github-actions, and
+# only if workflow files are added under .github/workflows later.
+# This entry makes that coverage automatic if that day comes.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
